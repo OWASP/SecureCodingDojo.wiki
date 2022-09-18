@@ -1,4 +1,4 @@
-| Challenge Name                                                                                                            | SANS CWE(s)              | OWASP Top 10 2017 | PCI-DSS Req. 6   | 
+| Challenge Name                                                                                                            | SANS CWE(s)              | OWASP Top 10 2021 | PCI-DSS Req. 6   | 
 |---------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------|------------------| 
 | Yellow Belt : Missing Authentication for Critical Function                                                                | CWE 306                   | A07               | 6.5.10, 6.5.8    | 
 | Yellow Belt : Reliance on Untrusted Inputs in a Security Decision                                                         | CWE 807                   | A01               | 6.5.10. 6.5.8    | 
