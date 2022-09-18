@@ -12,7 +12,7 @@
 | Purple Belt : URL Redirection to Untrusted Site ('Open Redirect')                                                         | CWE 601                   | A07               | N/A              | 
 | Purple Belt : Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') and related flaws      | CWE 79; CWE 829           | A03                | 6.5.7            | 
 | Purple Belt : Cross-Site Request Forgery (CSRF)                                                                           | CWE 352                   | A07               | 6.5.9            | 
-| Blue Belt : Unrestricted Upload of File with Dangerous Type                                                               | CWE 434                   | A08               | 6.5.8            | 
+| Blue Belt : Unrestricted Upload of File with Dangerous Type                                                               | CWE 434                   | A04               | 6.5.8            | 
 | Blue Belt : Improper Restriction of XML External Entity Reference ('XXE')                                                 | CWE 611                   | A05               | 6.5.1            | 
 | Blue Belt : Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')                                | CWE 22                    | A01               | 6.5.8            | 
 | Brown Belt : Incorrect Authorization                                                                                      | CWE 863                   | A01               | 6.5.4            | 
