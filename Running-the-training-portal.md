@@ -5,8 +5,8 @@ docker pull securecodingdojo/trainingportal
 
 Run with the following:
 ~~~~
-docker run -p 8081:8081 \
--e DATA_DIR=$DATA_DIR \
+docker run -d --restart always -p 8081:8081 \
+-e DATA_DIR=/dojofiles \
 -e CHALLENGE_MASTER_SALT=$CHALLENGE_MASTER_SALT \
 -e ENC_KEY=$ENC_KEY \
 -e ENC_KEY_IV=$ENC_KEY_IV \
