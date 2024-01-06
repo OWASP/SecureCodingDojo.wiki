@@ -23,7 +23,7 @@ Here's a sample config.json configuration. Save this file to the $DATA_DIR
     "dojoUrl" : "YOUR_DOJO_PUBLIC_URL",
     "moduleUrls" : {
         "blackBelt":"YOUR_INSECURE_INC_PUBLIC_URL",
-        "securityCodeReviewMaster":"https://trendmicro.github.io/SecureCodingDojo/codereview101/?fromPortal"
+        "securityCodeReviewMaster":"https://owasp.org/SecureCodingDojo/codereview101/?fromPortal"
     },
 
     "localUsersPath" : "localUsers.json",
