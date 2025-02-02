@@ -1,6 +1,8 @@
+~~~~
 ========
-**DEPRECATED - It is recommended to follow Deploying with Docker for the easiest installation and deployment approach.**
+DEPRECATED - It is recommended to follow Deploying with Docker for the easiest installation and deployment approach.
 ========
+~~~~
 
 #### Installing on a CentOS VM
 
