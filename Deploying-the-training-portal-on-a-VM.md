@@ -1,44 +1,6 @@
-#### Docker install
-~~~~
-docker pull securecodingdojo/trainingportal
-~~~~
-
-Run with the following:
-~~~~
-docker run -d --restart always -p 8081:8081 \
--e DATA_DIR=/dojofiles \
--e CHALLENGE_MASTER_SALT=$CHALLENGE_MASTER_SALT \
--e ENC_KEY=$ENC_KEY \
--e ENC_KEY_IV=$ENC_KEY_IV \
---volume=$DATA_DIR:/dojofiles:consistent \
-securecodingdojo/trainingportal
-~~~~
-
-Training portal with local user account setup will be running at: http://localhost:8081/. You can front it with NGINX (see below) and configure the public url in config.json .
-
-Here's a sample config.json configuration. Save this file to the $DATA_DIR
-
-~~~~
-{
-    "dojoUrl" : "YOUR_DOJO_PUBLIC_URL",
-    "moduleUrls" : {
-        "blackBelt":"YOUR_INSECURE_INC_PUBLIC_URL",
-        "securityCodeReviewMaster":"https://owasp.org/SecureCodingDojo/codereview101/?fromPortal"
-    },
-
-    "localUsersPath" : "localUsers.json",
-}
-~~~~
-
-Environment variables
-~~~~
-$DATA_DIR - docker volume on the host where to store the db
-$CHALLENGE_MASTER_SALT - secret shared between portal and vulnerable apps to validate challenges
-$ENC_KEY - seed for encryption key, (store somewhere else, like /etc/profile.d)
-$ENC_KEY_IV - seed for encryption IV (store somewhere else, like /etc/profile.d)
-~~~~
-
-
+========
+**DEPRECATED - It is recommended to follow Deploying with Docker for the easiest installation and deployment approach.**
+========
 
 #### Installing on a CentOS VM
 
